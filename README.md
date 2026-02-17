@@ -8,80 +8,79 @@ Este servidor permite a los asistentes de IA (como GitHub Copilot en VS Code) co
 
 ## 🚀 Instalación
 
-### Instalación global (recomendada)
-
-```bash
-npm install -g @massimodutti/holyguide-mcp
-```
-
-### O usar directamente con npx
-
-No necesitas instalar nada, solo configurar VS Code.
+No necesitas instalar nada manualmente. Solo configura VS Code y usará `npx` automáticamente.
 
 ## 🔧 Configuración en VS Code
 
-Añade esto a tu `settings.json` de VS Code (o en `.vscode/mcp.json` del proyecto):
+Añade esto a tu archivo `.vscode/mcp.json` en tu proyecto (o en `settings.json` global):
 
 ```json
 {
-  "mcp": {
-    "servers": {
-      "holyguide": {
-        "type": "stdio",
-        "command": "npx",
-        "args": ["-y", "@gerardlopezdev/holyguide-mcp"]
-      }
+  "servers": {
+    "holyguide": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@gerardlopezdev/holyguide-mcp"]
     }
   }
 }
 ```
 
+Reinicia VS Code y el MCP estará disponible.
+
 ## 🛠️ Herramientas disponibles
 
 | Herramienta | Descripción |
 |-------------|-------------|
-| `get_typography` | Obtiene documentación de tipografías |
-| `get_spacing` | Obtiene documentación de espaciado (paddings, margins) |
-| `get_colors` | Obtiene documentación de colores |
-| `get_flexbox` | Obtiene helpers de flexbox |
-| `get_buttons` | Obtiene documentación de botones |
+| `get_typography` | Documentación de tipografías |
+| `get_spacing` | Documentación de espaciado (paddings, margins) |
+| `get_colors` | Documentación de colores |
+| `get_flexbox` | Helpers de flexbox |
+| `get_buttons` | Documentación de botones |
 | `get_components` | Lista de componentes disponibles |
 | `get_templates` | Lista de templates/plantillas |
-| `get_page` | Obtiene cualquier página específica de HolyGuide |
-| `search_holyguide` | Búsqueda inteligente en toda la documentación |
-| `get_all_foundations` | Obtiene toda la documentación de foundations |
+| `get_page` | Cualquier página específica de HolyGuide |
+| `search_holyguide` | Búsqueda en toda la documentación |
+| `get_all_foundations` | Toda la documentación de foundations |
 
 ## 💬 Ejemplos de uso
 
 Una vez configurado, puedes pedirle al asistente:
 
 - *"¿Cómo hago un botón que ocupe todo el ancho?"*
-- *"Usa HolyGuide para darme las clases de padding responsive"*
+- *"Dame las clases de padding responsive de HolyGuide"*
 - *"¿Qué tipografías debo usar según HolyGuide?"*
 - *"Genera un card siguiendo el Design System de Massimo Dutti"*
 
 ## 🔄 Caché
 
-El servidor cachea las respuestas durante 5 minutos para mejorar el rendimiento. Los datos siempre están actualizados desde https://holyguide.es/
+El servidor cachea las respuestas durante 5 minutos para mejorar el rendimiento. Los datos se obtienen en tiempo real desde https://holyguide.es/
 
 ## 📝 Desarrollo local
 
 ```bash
 # Clonar el repositorio
-git clone https://github.com/gerardlopezdev/holyguide-mcp.git
+git clone https://github.com/glopezi1997/holyguide-mcp.git
 cd holyguide-mcp
 
 # Instalar dependencias
 npm install
 
-# Modo desarrollo con recarga automática
-npm run dev
-
-# Build para producción
+# Build
 npm run build
 
 # Ejecutar
 npm start
+```
+
+## 📦 Publicar nueva versión
+
+```bash
+# Incrementar versión
+npm version patch  # o minor / major
+
+# Publicar
+npm publish --access public
 ```
 
 ## 🤝 Contribuir
@@ -94,4 +93,4 @@ npm start
 
 ## 📄 Licencia
 
-MIT - Massimo Dutti Web Team
+MIT

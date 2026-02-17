@@ -1,6 +1,6 @@
 {
   "name": "@gerardlopezdev/holyguide-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP Server for Massimo Dutti HolyGuide Design System - Access design tokens, components, and documentation",
   "main": "dist/index.js",
   "type": "module",

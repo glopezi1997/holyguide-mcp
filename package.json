@@ -1,0 +1,50 @@
+{
+  "name": "@gerardlopezdev/holyguide-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Massimo Dutti HolyGuide Design System - Access design tokens, components, and documentation",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "holyguide-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "design-system",
+    "massimo-dutti",
+    "holyguide",
+    "ai",
+    "copilot",
+    "claude"
+  ],
+  "author": "Massimo Dutti Web Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gerardlopezdev/holyguide-mcp.git"
+  },
+  "homepage": "https://holyguide.es",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
